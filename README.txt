@@ -1,13 +1,20 @@
-İŞLETME YÖNETİMİ – ANDROID PWA
+İLAÇLAMA YÖNETİM PANELİ
 
-Bu bir APK değildir. Android Chrome ile ana ekrana kurulabilen bir web uygulamasıdır. HTTPS üzerinde yayınlanmalıdır.
+Bu paket GitHub Pages üzerinden yayınlanabilen, telefona ana ekrandan eklenebilen bir PWA uygulamasıdır.
 
-Dosyalar: index.html, manifest.json, sw.js, ikon dosyaları. Hepsini GitHub deposunun ana dizinine yükleyin; ZIP dosyasını doğrudan yüklemeyin.
+ÖZELLİKLER
+- Randevu oluşturma: müşteri, apartman, telefon, adres, daire, ücret, alınan ödeme, tarih, saat, durum ve not.
+- Randevu kaydında müşteri otomatik oluşturulur veya mevcut müşteriyle eşleştirilir.
+- Takvim ve gün bazlı randevu görünümü.
+- Müşteri listesi, detayları ve geçmiş randevuları.
+- Gider kayıtları ve aylık gelir/gider sütun grafiği.
+- JSON yedek alma ve geri yükleme.
+- İlk yüklemeden sonra çevrimdışı kullanım için önbellek.
 
-GitHub Pages: Repository > Settings > Pages > Deploy from a branch > main > /(root) > Save. Yayınlanan adresi Android Chrome'da açıp menüden Uygulamayı yükle / Ana ekrana ekle seçin.
+ÖNEMLİ
+Veriler bu cihazdaki tarayıcı depolamasında saklanır. Tarayıcı verileri silinirse kaybolabilir; düzenli yedek alın. Bu sürüm bulut senkronizasyonu, çok kullanıcılı personel erişimi veya otomatik SMS gönderimi içermez.
 
-GİZLİLİK: Excel'den çıkarılan müşteri ve işlem yedeği ayrı JSON dosyasıdır. Bu dosyayı GitHub'a veya başka herkese açık yere yüklemeyin. Yalnızca uygulamanın Raporlar > Yedekten geri yükle bölümünden telefonda seçin.
-
-Kayıtlar cihazdaki tarayıcı depolamasında tutulur; sunucuya gönderilmez. Tarayıcı verilerini temizlemek veya uygulamayı kaldırmak kayıtları silebilir. Düzenli olarak Raporlar > Yedekle bölümünden JSON yedeği alın.
-
-Bu sürüm Excel'in tüm işlevlerinin birebir kopyası olarak doğrulanmış değildir; uygulama özellikleri ve Excel aktarımı kullanmadan önce kontrol edilmelidir.
+KURULUM
+1. GitHub deposunda mevcut uygulama dosyalarını bu pakettekilerle değiştirin.
+2. GitHub Pages etkin olduğunda sayfayı Chrome'da açın.
+3. Chrome menüsünden Ana ekrana ekle / Uygulamayı yükle seçeneğini kullanın.
